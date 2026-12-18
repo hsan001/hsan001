@@ -2,7 +2,7 @@
 **Security Detection Engineer & Applied Cybersecurity Researcher**  
 📍 Dubai, United Arab Emirates (GST / UTC+4)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad_Hassan_Jalal-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohammd-hassan-jalal-820192228)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad_Hassan_Jalal-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohammad-hassan-jalal/)
 [![GitHub](https://img.shields.io/badge/GitHub-hsan001-181717?style=flat&logo=github)](https://github.com/hsan001)
 [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-Active_Operator-9FEF00?style=flat&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/01a0c923-d1a7-72e6-a5c0-60f1a225508f?utm_medium=copy_url)
 
@@ -100,5 +100,5 @@ Detailed threat modeling and architectural decisions authored across the flagshi
 ## 📬 Contact & Professional Inquiries
 
 * **Email:** [hsanjlallko@gmail.com](mailto:hsanjlallko@gmail.com)
-* **LinkedIn:** [linkedin.com/in/mohammd-hassan-jalal-820192228](https://www.linkedin.com/in/mohammd-hassan-jalal-820192228)
+* **LinkedIn:** [linkedin.com/in/mohammad-hassan-jalal](https://www.linkedin.com/in/mohammad-hassan-jalal/)
 * **GitHub:** [github.com/hsan001](https://github.com/hsan001)
